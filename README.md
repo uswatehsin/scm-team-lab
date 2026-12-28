@@ -22,3 +22,4 @@ How We Work
 2. Each student works on a separate branch.
 3. Changes are submitted through pull requests.
 4. Team members review changes before merging.
+GitLab push mirroring test - SCM Lab.
