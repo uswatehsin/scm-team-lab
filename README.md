@@ -1,25 +1,60 @@
-SCM Team Lab
+SCM GitLab Lab
 
-About
+Project Overview
 
-This repository is created for the Software Configuration Management lab. It demonstrates teamwork and the use of Git and GitHub.
+This repository is created as part of the Software Configuration Management (SCM) assignment to practise Git and GitLab features.
 
-Team Members
+The project demonstrates repository management, version control, collaboration, issue tracking, branching, merge requests, and CI/CD workflows.
 
-- Student 1 - Maintainer
-- Student 2 - Contributor
-- Student 3 - Contributor
+Objectives
 
-Folder Structure
+- Understand GitLab repository management.
+- Practise branching and merging.
+- Manage issues, labels, and milestones.
+- Use merge requests for reviewing and integrating changes.
+- Configure and understand CI/CD pipelines.
+- Maintain project documentation.
 
-- profiles/ - Contains team members' profile files.
-- docs/ - Contains project documentation.
-- src/ - Contains source code.
+Repository Structure
 
-How We Work
+- "docs/" – Project documentation and related files.
+- "profiles/" – Profile-related project files.
+- "src/" – Source code files.
+- "README.md" – Project overview and instructions.
+- "CONTRIBUTING.md" – Guidelines for contributing to the repository.
 
-1. Every task is created as a GitHub issue.
-2. Each student works on a separate branch.
-3. Changes are submitted through pull requests.
-4. Team members review changes before merging.
-GitLab push mirroring test - SCM Lab.
+Getting Started
+
+1. Open the repository in GitLab.
+2. Clone the repository to your local computer if you need to work locally.
+3. Create a separate branch for your changes.
+4. Make and test your changes.
+5. Commit and push your branch.
+6. Create a merge request for review.
+
+Contribution Guidelines
+
+Contributors should:
+
+- Create a separate branch for each task or feature.
+- Use clear and meaningful commit messages.
+- Test changes before submitting merge requests.
+- Describe their changes in the merge request.
+- Address review feedback before merging.
+- Avoid committing passwords, tokens, or other confidential information.
+
+Version Control
+
+The "main" branch contains the stable project version. Changes should be submitted through merge requests rather than direct pushes.
+
+Tools Used
+
+- Git
+- GitLab
+- GitHub
+- GitLab CI/CD
+
+License
+
+This project is developed for educational purposes as part of an SCM assignment.
+
